@@ -1,0 +1,229 @@
+/* Reset & Base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: #002147;
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.brand img {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+}
+
+.brand h1 {
+  font-size: 1.2rem;
+  color: white;
+}
+
+.navlinks {
+    margin-left: 380px;
+}
+
+.navlinks a {
+  color: white;
+  text-decoration: none;
+  margin-left: 1.5rem;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.navlinks a:hover {
+  color: aqua;
+}
+
+
+/* Hero Section */
+.admission-hero {
+    background: url('https://admission.com.pk/wp-content/uploads/2020/04/Mehren.jpg') no-repeat center center/cover;
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    color: #fff;
+    text-align: center;
+}
+
+.admission-hero h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.admission-hero p {
+    font-size: 20px;
+    text-transform: capitalize;
+    font-weight: 100;
+}
+
+/* Admission Info */
+.admission-info {
+    padding: 60px 0;
+}
+
+.admission-info h3 {
+    font-size: 28px;
+    color: #002147;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.admission-info p {
+    font-size: 16px;
+    color: #555;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+}
+
+/* Steps Cards */
+.steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.step-card {
+    background-color: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.step-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.step-card h4 {
+    font-size: 20px;
+    color: #002147;
+    margin-bottom: 10px;
+}
+
+.step-card p {
+    font-size: 15px;
+    color: #555;
+}
+
+.step-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Admission Form */
+.admission-form-section {
+    padding: 60px 0;
+    background-color: #f5f5f5;
+}
+
+.admission-form-section h3 {
+    font-size: 28px;
+    color: #002147;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.admission-form {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #002147;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.form-group textarea {
+    resize: vertical;
+    height: 120px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #d71a28;
+    color: #fff;
+    padding: 12px 25px;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #b31420;
+}
+
+/* Footer */
+footer {
+    background-color: #002147;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 0;
+}
